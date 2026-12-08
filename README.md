@@ -3,7 +3,7 @@ i like to code.
 
 ## Projects I've Built
 - [ChunkGate](https://github.com/badgerbees/ChunkGate) - Self-hosted S3-compatible deduplication proxy
-- [plexus](https://github.com/badgerbees/plexus) - PII anonymization in Go, powered by Jev
+- [rua-replay](https://github.com/badgerbees/rua-replay) - Hermes Agent loop to Robot-Use Agents (RUA)
 
 ## OSS I've Contributed To
 - [openclaw](https://github.com/openclaw/openclaw) - AI Agent
