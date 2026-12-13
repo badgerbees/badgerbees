@@ -4,6 +4,7 @@ i like to code.
 ## Projects I've Built
 - [ChunkGate](https://github.com/badgerbees/ChunkGate) - Self-hosted S3-compatible deduplication proxy
 - [rua-replay](https://github.com/badgerbees/rua-replay) - Hermes Agent loop to Robot-Use Agents (RUA)
+- [m2s](https://github.com/badgerbees/m2s) - Ternary PyTorch-to-SystemVerilog compiler with on-chip FPGA weights
 
 ## OSS I've Contributed To
 - [openclaw](https://github.com/openclaw/openclaw) - AI Agent
