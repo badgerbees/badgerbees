@@ -3,7 +3,7 @@ i like to code.
 
 ## Projects I've Built
 - [ChunkGate](https://github.com/badgerbees/ChunkGate) - Self-hosted S3-compatible deduplication proxy
-- [rua-replay](https://github.com/badgerbees/rua-replay) - Hermes Agent loop to Robot-Use Agents (RUA)
+- [ReSil](https://github.com/badgerbees/resil) - Rebuilds discontinued chips into verified Verilog/RTL and iCE40 FPGA layouts from public pin specs
 - [m2s](https://github.com/badgerbees/m2s) (Model-to-Silicon) - Compiles AI language models into stationary-weight SystemVerilog RTL for FPGAs
 
 ## OSS I've Contributed To
